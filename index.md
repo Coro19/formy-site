@@ -4,7 +4,7 @@ title: Formy — Privacy Policy
 
 # Formy — Privacy Policy
 
-**Effective date: 13 October 2026**
+**Effective date: 15 December 2026**
 
 Formy ("the app", package `io.github.coro19.formy`) is a fitness app that counts repetitions and checks exercise form using the phone's camera, and lets you log workouts by hand. This policy explains what data the app handles, where it goes, and your rights.
 
@@ -28,11 +28,12 @@ The camera permission is used only while you track a set with the camera. Each f
 
 The app stores the following on your device, in its private storage:
 
-- your workout history: exercises, dates and times, sets, reps, weights, durations, and, for camera-tracked sets, form scores and form cues
+- your workout history: exercises, dates and times, sets, reps, weights, durations, and, for camera-tracked sets, form scores and form cues, which form checks the camera angle allowed, and any rep count you correct
 - exercises you create yourself
-- your app settings, such as the weight unit, default camera and keep-screen-on
+- routines: workouts you save to start again
+- your app settings, such as the weight unit, default camera, keep-screen-on and rest timer
 
-This data is not sent to the developer or to any third party. It is kept until you delete it. You can delete individual sets or whole workouts in History. Uninstalling the app or clearing its storage deletes all of it from the device.
+This data is not sent to the developer or to any third party. It is kept until you delete it. You can delete individual sets or whole workouts in History, and routines in Routines. Uninstalling the app or clearing its storage deletes all of it from the device.
 
 **Device backup.** If backup is turned on in your phone's settings, Android may include this app data in your device backup stored in your own Google account, and restore it if you reinstall the app or move to a new phone. This backup is managed by Google under your Google account settings. The developer has no access to it. You can turn backup off, or delete backups, in your Android and Google account settings.
 
