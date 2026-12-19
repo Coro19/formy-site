@@ -57,6 +57,10 @@ You can also reset or delete your advertising ID, or opt out of personalised ads
 
 **International transfers.** Google may process this data outside the EEA, including in the United States. Google relies on the EU–U.S. Data Privacy Framework and the European Commission's Standard Contractual Clauses for such transfers.
 
+## Feedback by email
+
+If you tap **Send feedback**, the app opens your own email app with a message addressed to the developer, prefilled with the app version, your device model and Android version. You can edit or delete any of it before sending. The app itself sends nothing. If you send the email, the developer receives your email address and what you wrote, and uses them only to reply to you and to improve the app. You can ask for your emails to be deleted at any time.
+
 ## What the app does not collect
 
 The app has no accounts and does not collect your name, email address, contacts, photos, video or precise location. It contains no analytics or crash-reporting SDKs besides what is built into Google AdMob. No data is sold.
