@@ -4,7 +4,7 @@ title: Formy — Privacy Policy
 
 # Formy — Privacy Policy
 
-**Effective date: 15 December 2026**
+**Effective date: 19 December 2026**
 
 Formy ("the app", package `io.github.coro19.formy`) is a fitness app that counts repetitions and checks exercise form using the phone's camera, and lets you log workouts by hand. This policy explains what data the app handles, where it goes, and your rights.
 
